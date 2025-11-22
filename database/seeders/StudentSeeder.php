@@ -14,13 +14,14 @@ class StudentSeeder extends Seeder
      */
     public function run(): void
     {
-        $Faker=Faker::create();
-
-        foreach (range(1,10) as $value) {
+        $Faker =Faker::create();
+        foreach (range(1,10) as $vlaue) {
             DB::table('students')->insert([
-                'name'=>$Faker->name(),
-                'email'=>$Faker->email(),
-                'address'=>$Faker->address(),
+                'name'=> $Faker->name(),
+                'email'=> $Faker->email(),
+                'address'=> $Faker->address(),
+                'image'=> null,
+
             ]);
         }
     }
